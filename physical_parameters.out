@@ -1,0 +1,63 @@
+=== Physical parameters (SI) ===
+P0=1e+02 Pa nu=8.9e-06: omega0=3.2404e+05 rad/s, f0=5.1572e+04 Hz, delta=27.4660
+   v0=3.3510e-17 m^3, mu=2.5133e-08, zeta=3.7600e+27, xi=4.9736e+15
+   nondimensional (v=v0*vt, t=s/omega0): mu/(v0 omega0^2)=7.1429e-03 = 1/(kappa P0)=7.1429e-03; zeta~=1.2000; xi~=0.1667
+   P1: delta >= sqrt(2): |chi_m| decreases monotonically in m*omega (no peak)
+   b*omega0/c^2 = 1.440e-04
+P0=1e+05 Pa nu=8.9e-06: omega0=1.0247e+07 rad/s, f0=1.6309e+06 Hz, delta=0.8686
+   v0=3.3510e-17 m^3, mu=2.5133e-08, zeta=3.7600e+30, xi=4.9736e+15
+   nondimensional (v=v0*vt, t=s/omega0): mu/(v0 omega0^2)=7.1429e-06 = 1/(kappa P0)=7.1429e-06; zeta~=1.2000; xi~=0.1667
+   P1: peak of |chi_m| at m*omega=8.0867e+06 rad/s (= 0.7892 omega0); |chi(peak)|/|chi(0)|=1.278
+   b*omega0/c^2 = 4.554e-03
+P0=1e+05 Pa nu=1.0e-06: omega0=1.0247e+07 rad/s, f0=1.6309e+06 Hz, delta=0.0976
+   v0=3.3510e-17 m^3, mu=2.5133e-08, zeta=3.7600e+30, xi=4.9736e+15
+   nondimensional (v=v0*vt, t=s/omega0): mu/(v0 omega0^2)=7.1429e-06 = 1/(kappa P0)=7.1429e-06; zeta~=1.2000; xi~=0.1667
+   P1: peak of |chi_m| at m*omega=1.0223e+07 rad/s (= 0.9976 omega0); |chi(peak)|/|chi(0)|=10.259
+   b*omega0/c^2 = 4.554e-03
+
+=== Gas volume fraction n0*v0 and kappa~ n0 (NR25) ===
+n0=1e+09/m^3 pref=1e+04: n0 v0=3.351e-08, kappa~n0=7.540e-03
+n0=1e+09/m^3 pref=1e+05: n0 v0=3.351e-08, kappa~n0=7.540e-04
+n0=1e+09/m^3 pref=1e+06: n0 v0=3.351e-08, kappa~n0=7.540e-05
+n0=1e+12/m^3 pref=1e+04: n0 v0=3.351e-05, kappa~n0=7.540e+00
+n0=1e+12/m^3 pref=1e+05: n0 v0=3.351e-05, kappa~n0=7.540e-01
+n0=1e+12/m^3 pref=1e+06: n0 v0=3.351e-05, kappa~n0=7.540e-02
+n0=1e+18/m^3 pref=1e+04: n0 v0=3.351e+01, kappa~n0=7.540e+06
+n0=1e+18/m^3 pref=1e+05: n0 v0=3.351e+01, kappa~n0=7.540e+05
+n0=1e+18/m^3 pref=1e+06: n0 v0=3.351e+01, kappa~n0=7.540e+04
+
+=== Example psi = exp(k cos wt): psi_m = I_m(k), (psi^2)_m = I_m(2k) ===
+k=0.5: min I_m(k)=1.02e-72 (>0); min I_m(2k)=1.12e-60; mean-free psi: number of m<=40 with (psi^2)_m<=0: 0, first m with >0: 1
+     (psi^2)_m (mean-free psi), m=1..6: [1.663e-02 6.788e-02 1.654e-02 2.387e-03 2.540e-04 2.176e-05]
+k=1.0: min I_m(k)=1.12e-60 (>0); min I_m(2k)=1.26e-48; mean-free psi: number of m<=40 with (psi^2)_m<=0: 0, first m with >0: 1
+     (psi^2)_m (mean-free psi), m=1..6: [0.16  0.345 0.157 0.044 0.009 0.002]
+k=2.0: min I_m(k)=1.26e-48 (>0); min I_m(2k)=1.49e-36; mean-free psi: number of m<=40 with (psi^2)_m<=0: 0, first m with >0: 1
+     (psi^2)_m (mean-free psi), m=1..6: [2.507 3.281 2.367 1.185 0.46  0.147]
+
+=== Check of Lemma 3.3 (harmonic balance) ===
+delta=0.87, Om=omega/omega0=0.5, zeta~=1.2, xi~=0.16666666666666666
+   A=(1e-03,2e-03) m=1: |G_m-chi_m|/|chi_m|=6.226e-06  (scales like A1*A2=2.0e-06)
+   A=(1e-03,2e-03) m=2: |G_m-chi_m|/|chi_m|=9.004e-06  (scales like A1*A2=2.0e-06)
+   A=(1e-03,2e-03) m=3: |G_m-chi_m|/|chi_m|=6.468e-05  (scales like A1*A2=2.0e-06)
+   A=(1e-03,2e-03) m=5: |G_m-chi_m|/|chi_m|=1.435e-04  (scales like A1*A2=2.0e-06)
+   A=(1e-02,2e-02) m=1: |G_m-chi_m|/|chi_m|=6.114e-04  (scales like A1*A2=2.0e-04)
+   A=(1e-02,2e-02) m=2: |G_m-chi_m|/|chi_m|=7.638e-04  (scales like A1*A2=2.0e-04)
+   A=(1e-02,2e-02) m=3: |G_m-chi_m|/|chi_m|=6.198e-03  (scales like A1*A2=2.0e-04)
+   A=(1e-02,2e-02) m=5: |G_m-chi_m|/|chi_m|=1.389e-02  (scales like A1*A2=2.0e-04)
+   A=(3e-02,1e-02) m=1: |G_m-chi_m|/|chi_m|=9.126e-04  (scales like A1*A2=3.0e-04)
+   A=(3e-02,1e-02) m=2: |G_m-chi_m|/|chi_m|=1.073e-03  (scales like A1*A2=3.0e-04)
+   A=(3e-02,1e-02) m=3: |G_m-chi_m|/|chi_m|=9.163e-03  (scales like A1*A2=3.0e-04)
+   A=(3e-02,1e-02) m=5: |G_m-chi_m|/|chi_m|=2.063e-02  (scales like A1*A2=3.0e-04)
+delta=0.098, Om=omega/omega0=0.3, zeta~=1.2, xi~=0.16666666666666666
+   A=(1e-03,2e-03) m=1: |G_m-chi_m|/|chi_m|=1.294e-05  (scales like A1*A2=2.0e-06)
+   A=(1e-03,2e-03) m=2: |G_m-chi_m|/|chi_m|=3.959e-05  (scales like A1*A2=2.0e-06)
+   A=(1e-03,2e-03) m=3: |G_m-chi_m|/|chi_m|=1.023e-04  (scales like A1*A2=2.0e-06)
+   A=(1e-03,2e-03) m=5: |G_m-chi_m|/|chi_m|=2.724e-03  (scales like A1*A2=2.0e-06)
+   A=(1e-02,2e-02) m=1: |G_m-chi_m|/|chi_m|=1.156e-03  (scales like A1*A2=2.0e-04)
+   A=(1e-02,2e-02) m=2: |G_m-chi_m|/|chi_m|=3.416e-03  (scales like A1*A2=2.0e-04)
+   A=(1e-02,2e-02) m=3: |G_m-chi_m|/|chi_m|=9.086e-03  (scales like A1*A2=2.0e-04)
+   A=(1e-02,2e-02) m=5: |G_m-chi_m|/|chi_m|=2.520e-01  (scales like A1*A2=2.0e-04)
+   A=(3e-02,1e-02) m=1: |G_m-chi_m|/|chi_m|=1.673e-03  (scales like A1*A2=3.0e-04)
+   A=(3e-02,1e-02) m=2: |G_m-chi_m|/|chi_m|=4.867e-03  (scales like A1*A2=3.0e-04)
+   A=(3e-02,1e-02) m=3: |G_m-chi_m|/|chi_m|=1.313e-02  (scales like A1*A2=3.0e-04)
+   A=(3e-02,1e-02) m=5: |G_m-chi_m|/|chi_m|=3.712e-01  (scales like A1*A2=3.0e-04)
